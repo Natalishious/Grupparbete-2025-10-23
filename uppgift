@@ -1,0 +1,5 @@
+Ni ska skapa ett lexikon som innehåller de 5 länder i Europa.
+Varje land ska ha 3 städer, varav en huvudstad.
+Dessa länder ska kunna sorteras dels alphabetiskt men också storleksmässigt (efter population)
+och ska kunna skrivas ut snyggt för användaren, via ett menysytem.
+Man ska även kunna skriva ut flera länders städer på samma sätt.
